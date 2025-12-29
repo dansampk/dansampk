@@ -1,5 +1,5 @@
 # 💫 About Me:
-hello._..
+hello._.
 
 
 # 💻 Tech Stack:
